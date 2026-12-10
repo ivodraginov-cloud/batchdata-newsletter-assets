@@ -1,0 +1,47 @@
+{
+  "canonical": "https://batchdata.io/newsletter/2026-12/",
+  "slug_requested": "2026-12",
+  "title_tag": "December 2026: What we shipped this year | BatchData Newsletter",
+  "h1": "What we shipped this year (and why it matters to you)",
+  "meta_description": "Parcel Boundaries nationwide, 156M+ permits, Buy Box and Reverse Skip Tracing, plus how our data stacked up in a five-provider test.",
+  "og:title": "What we shipped this year (and why it matters to you)",
+  "og:description": "Parcel Boundaries nationwide, 156M+ permits, Buy Box and Reverse Skip Tracing, plus how our data stacked up in a five-provider test.",
+  "og:type": "article",
+  "og:url": "https://batchdata.io/newsletter/2026-12/",
+  "og:image": "https://raw.githubusercontent.com/ivodraginov-cloud/batchdata-newsletter-assets/main/2026-12/web/images/batchdata-hero-parcel-boundaries.jpg",
+  "og:image:width": 1200,
+  "og:image:height": 600,
+  "og:image:alt": "Aerial of a home with its whole lot outlined in coral and a single map pin on the roof.",
+  "twitter:card": "summary_large_image",
+  "date_published": "2026-12-14",
+  "email_send_date": "2026-12-15",
+  "issue_month": "December 2026",
+  "archive_hook": "Parcel Boundaries nationwide, 156M+ permits, Buy Box and Reverse Skip Tracing, plus how our data stacked up in a five-provider test.",
+  "robots": "index, follow",
+  "utm_rule": "On-page links: utm_source=newsletter&utm_medium=web&utm_campaign=bd-newsletter-2026-12&utm_content=<same section slug as the email>",
+  "web_adaptations": [
+    {
+      "where": "Did you know, step 1",
+      "email": "Reply to this email to add BatchRank to your plan. It works with the property search you already run through our API.",
+      "web": "Contact us to add BatchRank to your plan. It works with the property search you already run through our API."
+    },
+    {
+      "where": "Closing",
+      "email": "Want any of this on your account? Reply to this email and we'll help you set it up.",
+      "web": "Want any of this on your account? Contact us and we'll help you set it up."
+    }
+  ],
+  "omitted_email_only": [
+    "Unsubscribe or manage preferences link (email only)",
+    "\"You are receiving this because you are a BatchData customer or subscribed to product updates.\" (email only)",
+    "Mailing-address line \"BatchData, 1111B S Governors Ave #57570, Dover, DE 19904\" (CAN-SPAM, email only; the site footer already has company details)",
+    "Subject line and hidden preheader (used as page title and meta description instead)"
+  ],
+  "signup_module": {
+    "heading": "Get the BatchData newsletter",
+    "body": "Each month, the BatchData team shows what it shipped and what it means for your business.",
+    "label": "Work email",
+    "button": "Subscribe",
+    "privacy": "We use your email only to send the newsletter. See our privacy policy."
+  }
+}
